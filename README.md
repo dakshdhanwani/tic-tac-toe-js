@@ -15,7 +15,7 @@ A simple Tic Tac Toe game built using **HTML, CSS, and JavaScript** as a practic
 - JavaScript (DOM Manipulation)
 
 ## 📸 Preview
-(Add a screenshot here later)
+![Tic Tac Toe Screenshot](Screenshot.png)
 
 ## 📚 What I Learned
 - DOM selection and manipulation
@@ -24,7 +24,7 @@ A simple Tic Tac Toe game built using **HTML, CSS, and JavaScript** as a practic
 - UI state management
 
 ## 🔗 Live Demo
-(Will add GitHub Pages link)
+https://dakshdhanwani.github.io/tic-tac-toe-js/
 
 ---
 
